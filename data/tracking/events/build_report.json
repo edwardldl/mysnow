@@ -1,11 +1,11 @@
 {
   "direct": {
-    "acceptedEventCount": 43,
-    "inputRowCount": 712,
+    "acceptedEventCount": 45,
+    "inputRowCount": 723,
     "resorts": {
       "aspen": {
-        "acceptedEventCount": 43,
-        "inputRowCount": 712,
+        "acceptedEventCount": 45,
+        "inputRowCount": 723,
         "rejectedReasons": [
           "INVALID_DIRECT_PAIR",
           "INVALID_DIRECT_PAIR",
@@ -320,6 +320,10 @@
           "INVALID_DIRECT_PAIR",
           "INVALID_DIRECT_PAIR",
           "INVALID_DIRECT_PAIR",
+          "INVALID_DIRECT_PAIR",
+          "INVALID_DIRECT_PAIR",
+          "INVALID_DIRECT_PAIR",
+          "INVALID_DIRECT_PAIR",
           "INSUFFICIENT_NEW_SNOW",
           "INVALID_DIRECT_PAIR",
           "INSUFFICIENT_NEW_SNOW",
@@ -675,26 +679,31 @@
           "INVALID_DIRECT_PAIR",
           "INVALID_DIRECT_PAIR",
           "INVALID_DIRECT_PAIR",
+          "INVALID_DIRECT_PAIR",
+          "INVALID_DIRECT_PAIR",
+          "INVALID_DIRECT_PAIR",
+          "INVALID_DIRECT_PAIR",
+          "INSUFFICIENT_NEW_SNOW",
           "INVALID_DIRECT_PAIR"
         ],
-        "rejectedRowCount": 669,
+        "rejectedRowCount": 678,
         "rejectionCounts": {
           "INSUFFICIENT_FRESH_SWE": 5,
-          "INSUFFICIENT_NEW_SNOW": 10,
-          "INVALID_DIRECT_PAIR": 654
+          "INSUFFICIENT_NEW_SNOW": 11,
+          "INVALID_DIRECT_PAIR": 662
         }
       }
     }
   },
-  "eventCount": 185,
+  "eventCount": 189,
   "eventsPath": "data/tracking/events/events.csv",
   "labelQualityCounts": {
-    "direct": 43,
-    "weak_snotel_diff": 142
+    "direct": 45,
+    "weak_snotel_diff": 144
   },
   "weakSnotelDiff": {
-    "acceptedEventCount": 142,
-    "candidateCount": 2807,
+    "acceptedEventCount": 144,
+    "candidateCount": 2814,
     "gates": {
       "maxTavgC": 0.5,
       "maxTmaxC": 1.5,
@@ -702,13 +711,13 @@
       "minSweGainMm": 5.0,
       "precipExcessMm": 2.0
     },
-    "inputRowCount": 2814,
+    "inputRowCount": 2821,
     "qcWeight": 0.25,
-    "rejectedCandidateCount": 2665,
+    "rejectedCandidateCount": 2670,
     "rejectionCounts": {
-      "DEPTH_DECREASED_MELT_OR_SETTLEMENT": 756,
+      "DEPTH_DECREASED_MELT_OR_SETTLEMENT": 759,
       "INSUFFICIENT_DEPTH_GAIN": 48,
-      "INSUFFICIENT_SWE_GAIN": 1710,
+      "INSUFFICIENT_SWE_GAIN": 1712,
       "MISSING_MEASUREMENT": 3,
       "NON_CONSECUTIVE_DAYS": 7,
       "RAIN_PHASE_SUSPECTED_PRECIP_EXCESS": 63,
