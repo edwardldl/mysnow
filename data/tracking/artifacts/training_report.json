@@ -3,20 +3,38 @@
   "artifactId": "regional-slr-tracking-kuchera-v1",
   "artifactPath": "data/tracking/artifacts/tracking-candidate-v1.json",
   "artifactVersion": "tracking-kuchera-v1",
-  "baseline": null,
-  "calibrated": null,
-  "holdoutComputable": false,
-  "holdoutNote": "Temporal holdout not computable (needs >=10 rows, a test water year with >=5 rows, and >=5 earlier-year training rows); candidate fit on all rows without holdout metrics.",
+  "baseline": {
+    "bias": 9.56898580952381,
+    "mae": 9.56898580952381,
+    "medianAbsoluteError": 9.357412,
+    "rmse": 10.439608327177961
+  },
+  "calibrated": {
+    "bias": 2.291540045614971,
+    "mae": 2.528023690739945,
+    "medianAbsoluteError": 1.8215629999999994,
+    "rmse": 3.2080783486618802
+  },
+  "holdoutComputable": true,
+  "holdoutNote": null,
+  "improvement": {
+    "heldOutImprovement": true,
+    "mae": 7.040962118783865,
+    "medianAbsoluteError": 7.535849000000001
+  },
   "input": "data/tracking/alignment/trainer_rows.csv",
   "productionEnablement": false,
-  "rowCount": 140,
+  "rowCount": 161,
   "split": {
-    "method": "none (insufficient data for a temporal holdout)",
+    "leakageGroup": "storm_group_id",
+    "method": "chronological water-year holdout with complete storm groups",
     "stationCount": 8,
+    "testEventCount": 21,
+    "testWaterYear": 2027,
     "trainEventCount": 140,
-    "waterYears": {
-      "2026": 140
-    }
+    "trainWaterYears": [
+      2026
+    ]
   },
   "status": "unvalidated"
 }

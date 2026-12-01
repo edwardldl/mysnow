@@ -36,9 +36,8 @@ Generated for 2026-12-01.
 
 ## Alignment and training
 
-- Trainer rows aligned: 140
-- Holdout MAE: not computable yet (insufficient aligned events).
-- Note: Temporal holdout not computable (needs >=10 rows, a test water year with >=5 rows, and >=5 earlier-year training rows); candidate fit on all rows without holdout metrics.
+- Trainer rows aligned: 161
+- Holdout MAE: Kuchera baseline 9.569 vs candidate 2.528
 
 ## Production gates
 
