@@ -9,43 +9,43 @@
           "CA": {
             "alignedEventCount": 22,
             "alignedStationCount": 1,
-            "inputEventCount": 22,
+            "inputEventCount": 23,
             "inputStationCount": 1
           },
           "CO": {
             "alignedEventCount": 33,
             "alignedStationCount": 2,
-            "inputEventCount": 55,
+            "inputEventCount": 60,
             "inputStationCount": 2
           },
           "MT": {
             "alignedEventCount": 21,
             "alignedStationCount": 1,
-            "inputEventCount": 29,
+            "inputEventCount": 31,
             "inputStationCount": 1
           },
           "UT": {
             "alignedEventCount": 22,
             "alignedStationCount": 1,
-            "inputEventCount": 23,
+            "inputEventCount": 24,
             "inputStationCount": 1
           },
           "WA": {
             "alignedEventCount": 34,
             "alignedStationCount": 2,
-            "inputEventCount": 34,
+            "inputEventCount": 35,
             "inputStationCount": 2
           },
           "WY": {
             "alignedEventCount": 29,
             "alignedStationCount": 1,
-            "inputEventCount": 30,
+            "inputEventCount": 31,
             "inputStationCount": 1
           }
         },
-        "downloadedRequestCount": 8,
+        "downloadedRequestCount": 0,
         "failedRequests": {},
-        "inputEventCount": 193,
+        "inputEventCount": 204,
         "limitations": [
           "Historical Forecast coverage is recent and model-dependent; it is not ERA5 or the original operational forecast.",
           "The response does not identify the exact contributing best-match model, so model provenance is incomplete.",
@@ -53,13 +53,14 @@
           "Only model-snowfall hours are used; observed events with no aligned modeled snowfall are rejected.",
           "The requested profile lacks dew point and vertical velocity, so it supports exact MySnow Kuchera but not a true Cobb estimate."
         ],
-        "rejectedEventCount": 32,
+        "rejectedEventCount": 43,
         "rejectionCounts": {
+          "INCOMPLETE_OBSERVATION_WINDOW": 11,
           "NO_MODEL_SNOWFALL_ALIGNMENT": 32
         },
         "requestedPeriod": [
           "2025-10-14",
-          "2026-11-29"
+          "2026-12-05"
         ],
         "requestedStationCount": 8,
         "requestedStations": [
@@ -92,9 +93,9 @@
           {
             "cacheFile": "1308:UT:SNTL/wy2027.json",
             "cacheSha256": "ac17a612cf097017ea16e9624d83c17baa8ab57e568fc4417e20dc0e55a64d16",
-            "eventCount": 3,
+            "eventCount": 4,
             "period": "wy2027",
-            "requestEnd": "2026-11-23",
+            "requestEnd": "2026-12-06",
             "requestStart": "2026-11-18",
             "returnedElevationM": 2684.0,
             "returnedLatitude": 40.615543,
@@ -102,7 +103,7 @@
             "state": "UT",
             "stationId": "1308:UT:SNTL",
             "timezone": "GMT",
-            "url": "https://historical-forecast-api.open-meteo.com/v1/forecast?latitude=40.5912&longitude=-111.6377&start_date=2026-11-18&end_date=2026-11-23&hourly=temperature_2m%2Cprecipitation%2Csnowfall%2Cfreezing_level_height%2Ctemperature_1000hPa%2Ctemperature_975hPa%2Ctemperature_950hPa%2Ctemperature_925hPa%2Ctemperature_900hPa%2Ctemperature_850hPa%2Ctemperature_800hPa%2Ctemperature_700hPa%2Ctemperature_600hPa%2Ctemperature_500hPa%2Cgeopotential_height_1000hPa%2Cgeopotential_height_975hPa%2Cgeopotential_height_950hPa%2Cgeopotential_height_925hPa%2Cgeopotential_height_900hPa%2Cgeopotential_height_850hPa%2Cgeopotential_height_800hPa%2Cgeopotential_height_700hPa%2Cgeopotential_height_600hPa%2Cgeopotential_height_500hPa&timezone=UTC",
+            "url": "https://historical-forecast-api.open-meteo.com/v1/forecast?latitude=40.5912&longitude=-111.6377&start_date=2026-11-18&end_date=2026-12-06&hourly=temperature_2m%2Cprecipitation%2Csnowfall%2Cfreezing_level_height%2Ctemperature_1000hPa%2Ctemperature_975hPa%2Ctemperature_950hPa%2Ctemperature_925hPa%2Ctemperature_900hPa%2Ctemperature_850hPa%2Ctemperature_800hPa%2Ctemperature_700hPa%2Ctemperature_600hPa%2Ctemperature_500hPa%2Cgeopotential_height_1000hPa%2Cgeopotential_height_975hPa%2Cgeopotential_height_950hPa%2Cgeopotential_height_925hPa%2Cgeopotential_height_900hPa%2Cgeopotential_height_850hPa%2Cgeopotential_height_800hPa%2Cgeopotential_height_700hPa%2Cgeopotential_height_600hPa%2Cgeopotential_height_500hPa&timezone=UTC",
             "utcOffsetSeconds": 0
           },
           {
@@ -124,9 +125,9 @@
           {
             "cacheFile": "1326:CO:SNTL/wy2027.json",
             "cacheSha256": "a8e7bfd58e77d5254be2f0bb34cbabed483ceed799d888b8d0724730d1ca9093",
-            "eventCount": 2,
+            "eventCount": 3,
             "period": "wy2027",
-            "requestEnd": "2026-11-23",
+            "requestEnd": "2026-12-04",
             "requestStart": "2026-11-13",
             "returnedElevationM": 3508.0,
             "returnedLatitude": 38.993702,
@@ -134,7 +135,7 @@
             "state": "CO",
             "stationId": "1326:CO:SNTL",
             "timezone": "GMT",
-            "url": "https://historical-forecast-api.open-meteo.com/v1/forecast?latitude=39.0007&longitude=-106.8391&start_date=2026-11-13&end_date=2026-11-23&hourly=temperature_2m%2Cprecipitation%2Csnowfall%2Cfreezing_level_height%2Ctemperature_1000hPa%2Ctemperature_975hPa%2Ctemperature_950hPa%2Ctemperature_925hPa%2Ctemperature_900hPa%2Ctemperature_850hPa%2Ctemperature_800hPa%2Ctemperature_700hPa%2Ctemperature_600hPa%2Ctemperature_500hPa%2Cgeopotential_height_1000hPa%2Cgeopotential_height_975hPa%2Cgeopotential_height_950hPa%2Cgeopotential_height_925hPa%2Cgeopotential_height_900hPa%2Cgeopotential_height_850hPa%2Cgeopotential_height_800hPa%2Cgeopotential_height_700hPa%2Cgeopotential_height_600hPa%2Cgeopotential_height_500hPa&timezone=UTC",
+            "url": "https://historical-forecast-api.open-meteo.com/v1/forecast?latitude=39.0007&longitude=-106.8391&start_date=2026-11-13&end_date=2026-12-04&hourly=temperature_2m%2Cprecipitation%2Csnowfall%2Cfreezing_level_height%2Ctemperature_1000hPa%2Ctemperature_975hPa%2Ctemperature_950hPa%2Ctemperature_925hPa%2Ctemperature_900hPa%2Ctemperature_850hPa%2Ctemperature_800hPa%2Ctemperature_700hPa%2Ctemperature_600hPa%2Ctemperature_500hPa%2Cgeopotential_height_1000hPa%2Cgeopotential_height_975hPa%2Cgeopotential_height_950hPa%2Cgeopotential_height_925hPa%2Cgeopotential_height_900hPa%2Cgeopotential_height_850hPa%2Cgeopotential_height_800hPa%2Cgeopotential_height_700hPa%2Cgeopotential_height_600hPa%2Cgeopotential_height_500hPa&timezone=UTC",
             "utcOffsetSeconds": 0
           },
           {
@@ -156,9 +157,9 @@
           {
             "cacheFile": "590:MT:SNTL/wy2027.json",
             "cacheSha256": "1cdfba06e593879ef18a54eb8853edabfbf69866708d3f1947627bd62bc6c9f8",
-            "eventCount": 3,
+            "eventCount": 5,
             "period": "wy2027",
-            "requestEnd": "2026-11-30",
+            "requestEnd": "2026-12-06",
             "requestStart": "2026-11-19",
             "returnedElevationM": 2690.0,
             "returnedLatitude": 45.28656,
@@ -166,7 +167,7 @@
             "state": "MT",
             "stationId": "590:MT:SNTL",
             "timezone": "GMT",
-            "url": "https://historical-forecast-api.open-meteo.com/v1/forecast?latitude=45.2741&longitude=-111.4269&start_date=2026-11-19&end_date=2026-11-30&hourly=temperature_2m%2Cprecipitation%2Csnowfall%2Cfreezing_level_height%2Ctemperature_1000hPa%2Ctemperature_975hPa%2Ctemperature_950hPa%2Ctemperature_925hPa%2Ctemperature_900hPa%2Ctemperature_850hPa%2Ctemperature_800hPa%2Ctemperature_700hPa%2Ctemperature_600hPa%2Ctemperature_500hPa%2Cgeopotential_height_1000hPa%2Cgeopotential_height_975hPa%2Cgeopotential_height_950hPa%2Cgeopotential_height_925hPa%2Cgeopotential_height_900hPa%2Cgeopotential_height_850hPa%2Cgeopotential_height_800hPa%2Cgeopotential_height_700hPa%2Cgeopotential_height_600hPa%2Cgeopotential_height_500hPa&timezone=UTC",
+            "url": "https://historical-forecast-api.open-meteo.com/v1/forecast?latitude=45.2741&longitude=-111.4269&start_date=2026-11-19&end_date=2026-12-06&hourly=temperature_2m%2Cprecipitation%2Csnowfall%2Cfreezing_level_height%2Ctemperature_1000hPa%2Ctemperature_975hPa%2Ctemperature_950hPa%2Ctemperature_925hPa%2Ctemperature_900hPa%2Ctemperature_850hPa%2Ctemperature_800hPa%2Ctemperature_700hPa%2Ctemperature_600hPa%2Ctemperature_500hPa%2Cgeopotential_height_1000hPa%2Cgeopotential_height_975hPa%2Cgeopotential_height_950hPa%2Cgeopotential_height_925hPa%2Cgeopotential_height_900hPa%2Cgeopotential_height_850hPa%2Cgeopotential_height_800hPa%2Cgeopotential_height_700hPa%2Cgeopotential_height_600hPa%2Cgeopotential_height_500hPa&timezone=UTC",
             "utcOffsetSeconds": 0
           },
           {
@@ -188,9 +189,9 @@
           {
             "cacheFile": "689:WY:SNTL/wy2027.json",
             "cacheSha256": "e2d1bf1e42f9dfa33b7f0a12a67eb4f9e2f66f6bd47749f6a044e66d6fe9c1fa",
-            "eventCount": 5,
+            "eventCount": 6,
             "period": "wy2027",
-            "requestEnd": "2026-11-30",
+            "requestEnd": "2026-12-07",
             "requestStart": "2026-11-18",
             "returnedElevationM": 2503.0,
             "returnedLatitude": 43.528606,
@@ -198,7 +199,7 @@
             "state": "WY",
             "stationId": "689:WY:SNTL",
             "timezone": "GMT",
-            "url": "https://historical-forecast-api.open-meteo.com/v1/forecast?latitude=43.5169&longitude=-110.9126&start_date=2026-11-18&end_date=2026-11-30&hourly=temperature_2m%2Cprecipitation%2Csnowfall%2Cfreezing_level_height%2Ctemperature_1000hPa%2Ctemperature_975hPa%2Ctemperature_950hPa%2Ctemperature_925hPa%2Ctemperature_900hPa%2Ctemperature_850hPa%2Ctemperature_800hPa%2Ctemperature_700hPa%2Ctemperature_600hPa%2Ctemperature_500hPa%2Cgeopotential_height_1000hPa%2Cgeopotential_height_975hPa%2Cgeopotential_height_950hPa%2Cgeopotential_height_925hPa%2Cgeopotential_height_900hPa%2Cgeopotential_height_850hPa%2Cgeopotential_height_800hPa%2Cgeopotential_height_700hPa%2Cgeopotential_height_600hPa%2Cgeopotential_height_500hPa&timezone=UTC",
+            "url": "https://historical-forecast-api.open-meteo.com/v1/forecast?latitude=43.5169&longitude=-110.9126&start_date=2026-11-18&end_date=2026-12-07&hourly=temperature_2m%2Cprecipitation%2Csnowfall%2Cfreezing_level_height%2Ctemperature_1000hPa%2Ctemperature_975hPa%2Ctemperature_950hPa%2Ctemperature_925hPa%2Ctemperature_900hPa%2Ctemperature_850hPa%2Ctemperature_800hPa%2Ctemperature_700hPa%2Ctemperature_600hPa%2Ctemperature_500hPa%2Cgeopotential_height_1000hPa%2Cgeopotential_height_975hPa%2Cgeopotential_height_950hPa%2Cgeopotential_height_925hPa%2Cgeopotential_height_900hPa%2Cgeopotential_height_850hPa%2Cgeopotential_height_800hPa%2Cgeopotential_height_700hPa%2Cgeopotential_height_600hPa%2Cgeopotential_height_500hPa&timezone=UTC",
             "utcOffsetSeconds": 0
           },
           {
@@ -220,9 +221,9 @@
           {
             "cacheFile": "784:CA:SNTL/wy2027.json",
             "cacheSha256": "aacaacdc075da4fb9f086f14de2303e92859beb06514ccb7a2b1a8bad78a43a6",
-            "eventCount": 4,
+            "eventCount": 5,
             "period": "wy2027",
-            "requestEnd": "2026-11-21",
+            "requestEnd": "2026-12-05",
             "requestStart": "2026-11-15",
             "returnedElevationM": 2443.0,
             "returnedLatitude": 39.180756,
@@ -230,7 +231,7 @@
             "state": "CA",
             "stationId": "784:CA:SNTL",
             "timezone": "GMT",
-            "url": "https://historical-forecast-api.open-meteo.com/v1/forecast?latitude=39.1899&longitude=-120.2658&start_date=2026-11-15&end_date=2026-11-21&hourly=temperature_2m%2Cprecipitation%2Csnowfall%2Cfreezing_level_height%2Ctemperature_1000hPa%2Ctemperature_975hPa%2Ctemperature_950hPa%2Ctemperature_925hPa%2Ctemperature_900hPa%2Ctemperature_850hPa%2Ctemperature_800hPa%2Ctemperature_700hPa%2Ctemperature_600hPa%2Ctemperature_500hPa%2Cgeopotential_height_1000hPa%2Cgeopotential_height_975hPa%2Cgeopotential_height_950hPa%2Cgeopotential_height_925hPa%2Cgeopotential_height_900hPa%2Cgeopotential_height_850hPa%2Cgeopotential_height_800hPa%2Cgeopotential_height_700hPa%2Cgeopotential_height_600hPa%2Cgeopotential_height_500hPa&timezone=UTC",
+            "url": "https://historical-forecast-api.open-meteo.com/v1/forecast?latitude=39.1899&longitude=-120.2658&start_date=2026-11-15&end_date=2026-12-05&hourly=temperature_2m%2Cprecipitation%2Csnowfall%2Cfreezing_level_height%2Ctemperature_1000hPa%2Ctemperature_975hPa%2Ctemperature_950hPa%2Ctemperature_925hPa%2Ctemperature_900hPa%2Ctemperature_850hPa%2Ctemperature_800hPa%2Ctemperature_700hPa%2Ctemperature_600hPa%2Ctemperature_500hPa%2Cgeopotential_height_1000hPa%2Cgeopotential_height_975hPa%2Cgeopotential_height_950hPa%2Cgeopotential_height_925hPa%2Cgeopotential_height_900hPa%2Cgeopotential_height_850hPa%2Cgeopotential_height_800hPa%2Cgeopotential_height_700hPa%2Cgeopotential_height_600hPa%2Cgeopotential_height_500hPa&timezone=UTC",
             "utcOffsetSeconds": 0
           },
           {
@@ -252,9 +253,9 @@
           {
             "cacheFile": "791:WA:SNTL/wy2027.json",
             "cacheSha256": "447bd05843e902c03b118b664087e3a0325f8292b7fea4d3702a3fc72465bb61",
-            "eventCount": 1,
+            "eventCount": 2,
             "period": "wy2027",
-            "requestEnd": "2026-12-01",
+            "requestEnd": "2026-12-05",
             "requestStart": "2026-11-28",
             "returnedElevationM": 1216.0,
             "returnedLatitude": 47.765564,
@@ -262,7 +263,7 @@
             "state": "WA",
             "stationId": "791:WA:SNTL",
             "timezone": "GMT",
-            "url": "https://historical-forecast-api.open-meteo.com/v1/forecast?latitude=47.7461&longitude=-121.0929&start_date=2026-11-28&end_date=2026-12-01&hourly=temperature_2m%2Cprecipitation%2Csnowfall%2Cfreezing_level_height%2Ctemperature_1000hPa%2Ctemperature_975hPa%2Ctemperature_950hPa%2Ctemperature_925hPa%2Ctemperature_900hPa%2Ctemperature_850hPa%2Ctemperature_800hPa%2Ctemperature_700hPa%2Ctemperature_600hPa%2Ctemperature_500hPa%2Cgeopotential_height_1000hPa%2Cgeopotential_height_975hPa%2Cgeopotential_height_950hPa%2Cgeopotential_height_925hPa%2Cgeopotential_height_900hPa%2Cgeopotential_height_850hPa%2Cgeopotential_height_800hPa%2Cgeopotential_height_700hPa%2Cgeopotential_height_600hPa%2Cgeopotential_height_500hPa&timezone=UTC",
+            "url": "https://historical-forecast-api.open-meteo.com/v1/forecast?latitude=47.7461&longitude=-121.0929&start_date=2026-11-28&end_date=2026-12-05&hourly=temperature_2m%2Cprecipitation%2Csnowfall%2Cfreezing_level_height%2Ctemperature_1000hPa%2Ctemperature_975hPa%2Ctemperature_950hPa%2Ctemperature_925hPa%2Ctemperature_900hPa%2Ctemperature_850hPa%2Ctemperature_800hPa%2Ctemperature_700hPa%2Ctemperature_600hPa%2Ctemperature_500hPa%2Cgeopotential_height_1000hPa%2Cgeopotential_height_975hPa%2Cgeopotential_height_950hPa%2Cgeopotential_height_925hPa%2Cgeopotential_height_900hPa%2Cgeopotential_height_850hPa%2Cgeopotential_height_800hPa%2Cgeopotential_height_700hPa%2Cgeopotential_height_600hPa%2Cgeopotential_height_500hPa&timezone=UTC",
             "utcOffsetSeconds": 0
           },
           {
@@ -316,9 +317,9 @@
           {
             "cacheFile": "US1COGN0018/wy2027.json",
             "cacheSha256": "9080f30f1014a24525a9ed714ae4c08c675d5658383673bea8b581f5a6c7e2fc",
-            "eventCount": 8,
+            "eventCount": 12,
             "period": "wy2027",
-            "requestEnd": "2026-11-25",
+            "requestEnd": "2026-12-06",
             "requestStart": "2026-10-23",
             "returnedElevationM": 2915.0,
             "returnedLatitude": 38.95309,
@@ -326,11 +327,11 @@
             "state": "CO",
             "stationId": "US1COGN0018",
             "timezone": "GMT",
-            "url": "https://historical-forecast-api.open-meteo.com/v1/forecast?latitude=38.9603&longitude=-106.9908&start_date=2026-10-23&end_date=2026-11-25&hourly=temperature_2m%2Cprecipitation%2Csnowfall%2Cfreezing_level_height%2Ctemperature_1000hPa%2Ctemperature_975hPa%2Ctemperature_950hPa%2Ctemperature_925hPa%2Ctemperature_900hPa%2Ctemperature_850hPa%2Ctemperature_800hPa%2Ctemperature_700hPa%2Ctemperature_600hPa%2Ctemperature_500hPa%2Cgeopotential_height_1000hPa%2Cgeopotential_height_975hPa%2Cgeopotential_height_950hPa%2Cgeopotential_height_925hPa%2Cgeopotential_height_900hPa%2Cgeopotential_height_850hPa%2Cgeopotential_height_800hPa%2Cgeopotential_height_700hPa%2Cgeopotential_height_600hPa%2Cgeopotential_height_500hPa&timezone=UTC",
+            "url": "https://historical-forecast-api.open-meteo.com/v1/forecast?latitude=38.9603&longitude=-106.9908&start_date=2026-10-23&end_date=2026-12-06&hourly=temperature_2m%2Cprecipitation%2Csnowfall%2Cfreezing_level_height%2Ctemperature_1000hPa%2Ctemperature_975hPa%2Ctemperature_950hPa%2Ctemperature_925hPa%2Ctemperature_900hPa%2Ctemperature_850hPa%2Ctemperature_800hPa%2Ctemperature_700hPa%2Ctemperature_600hPa%2Ctemperature_500hPa%2Cgeopotential_height_1000hPa%2Cgeopotential_height_975hPa%2Cgeopotential_height_950hPa%2Cgeopotential_height_925hPa%2Cgeopotential_height_900hPa%2Cgeopotential_height_850hPa%2Cgeopotential_height_800hPa%2Cgeopotential_height_700hPa%2Cgeopotential_height_600hPa%2Cgeopotential_height_500hPa&timezone=UTC",
             "utcOffsetSeconds": 0
           }
         ],
-        "reusedCacheRequestCount": 8,
+        "reusedCacheRequestCount": 16,
         "source": {
           "endpoint": "https://historical-forecast-api.open-meteo.com/v1/forecast",
           "hourlyFields": [
@@ -365,12 +366,12 @@
         "stationWaterYearRequestCount": 16
       },
       "eventsPath": "data/tracking/events/events.csv",
-      "inputEventCount": 193,
+      "inputEventCount": 204,
       "leakageRule": "snapshot issue time must precede event end; otherwise the historical-forecast archive backfill is used",
       "outputPath": "data/tracking/alignment/trainer_rows.csv",
       "rejectionCounts": {
-        "BACKFILL_PROFILE_REJECTED": 32,
-        "SNAPSHOT_NO_VALID_KUCHERA_INTERVALS": 17
+        "BACKFILL_PROFILE_REJECTED": 43,
+        "SNAPSHOT_NO_VALID_KUCHERA_INTERVALS": 28
       },
       "sourceCounts": {
         "open-meteo-historical-forecast": 161
