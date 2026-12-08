@@ -1,12 +1,14 @@
 {
   "direct": {
-    "acceptedEventCount": 49,
-    "inputRowCount": 742,
+    "acceptedEventCount": 50,
+    "inputRowCount": 745,
     "resorts": {
       "aspen": {
-        "acceptedEventCount": 49,
-        "inputRowCount": 742,
+        "acceptedEventCount": 50,
+        "inputRowCount": 745,
         "rejectedReasons": [
+          "INVALID_DIRECT_PAIR",
+          "INVALID_DIRECT_PAIR",
           "INVALID_DIRECT_PAIR",
           "INVALID_DIRECT_PAIR",
           "INVALID_DIRECT_PAIR",
@@ -701,11 +703,11 @@
           "INVALID_DIRECT_PAIR",
           "INVALID_DIRECT_PAIR"
         ],
-        "rejectedRowCount": 693,
+        "rejectedRowCount": 695,
         "rejectionCounts": {
           "INSUFFICIENT_FRESH_SWE": 5,
           "INSUFFICIENT_NEW_SNOW": 11,
-          "INVALID_DIRECT_PAIR": 677
+          "INVALID_DIRECT_PAIR": 679
         }
       }
     }
@@ -713,12 +715,12 @@
   "eventCount": 204,
   "eventsPath": "data/tracking/events/events.csv",
   "labelQualityCounts": {
-    "direct": 49,
-    "weak_snotel_diff": 155
+    "direct": 50,
+    "weak_snotel_diff": 154
   },
   "weakSnotelDiff": {
-    "acceptedEventCount": 155,
-    "candidateCount": 2870,
+    "acceptedEventCount": 154,
+    "candidateCount": 2877,
     "gates": {
       "maxTavgC": 0.5,
       "maxTmaxC": 1.5,
@@ -726,16 +728,16 @@
       "minSweGainMm": 5.0,
       "precipExcessMm": 2.0
     },
-    "inputRowCount": 2877,
+    "inputRowCount": 2884,
     "qcWeight": 0.25,
-    "rejectedCandidateCount": 2715,
+    "rejectedCandidateCount": 2723,
     "rejectionCounts": {
-      "DEPTH_DECREASED_MELT_OR_SETTLEMENT": 768,
+      "DEPTH_DECREASED_MELT_OR_SETTLEMENT": 772,
       "INSUFFICIENT_DEPTH_GAIN": 55,
-      "INSUFFICIENT_SWE_GAIN": 1735,
+      "INSUFFICIENT_SWE_GAIN": 1737,
       "MISSING_MEASUREMENT": 3,
       "NON_CONSECUTIVE_DAYS": 7,
-      "RAIN_PHASE_SUSPECTED_PRECIP_EXCESS": 68,
+      "RAIN_PHASE_SUSPECTED_PRECIP_EXCESS": 70,
       "RAIN_PHASE_SUSPECTED_TMAX": 48,
       "SLR_OUT_OF_RANGE": 4,
       "WARM_DAY": 27
