@@ -399,32 +399,23 @@
     ],
     "eventCount": 204
   },
-  "generatedForDate": "2026-12-08",
+  "generatedForDate": "2026-12-10",
   "observations": {
-    "ghcnDailyRowCount": 745,
+    "ghcnDailyRowCount": 746,
     "ghcnStationCount": 2,
     "recentStations": {
-      "ghcn": [
-        {
-          "latestObservationDate": "2026-12-05",
-          "station": "US1COEG0006"
-        },
-        {
-          "latestObservationDate": "2026-12-05",
-          "station": "US1COGN0018"
-        }
-      ],
+      "ghcn": [],
       "snotel": [
         {
-          "latestObservationDate": "2026-12-07",
+          "latestObservationDate": "2026-12-08",
           "station": "1308:UT:SNTL"
         },
         {
-          "latestObservationDate": "2026-12-07",
+          "latestObservationDate": "2026-12-08",
           "station": "1326:CO:SNTL"
         },
         {
-          "latestObservationDate": "2026-12-07",
+          "latestObservationDate": "2026-12-08",
           "station": "590:MT:SNTL"
         },
         {
@@ -432,21 +423,21 @@
           "station": "689:WY:SNTL"
         },
         {
-          "latestObservationDate": "2026-12-07",
+          "latestObservationDate": "2026-12-08",
           "station": "784:CA:SNTL"
         },
         {
-          "latestObservationDate": "2026-12-07",
+          "latestObservationDate": "2026-12-08",
           "station": "791:WA:SNTL"
         },
         {
-          "latestObservationDate": "2026-12-07",
+          "latestObservationDate": "2026-12-08",
           "station": "909:WA:SNTL"
         }
       ],
       "windowDays": 3
     },
-    "snotelDailyRowCount": 2891,
+    "snotelDailyRowCount": 2897,
     "snotelStationCount": 7
   },
   "productionGates": {
@@ -464,7 +455,7 @@
     "resortsWithSnotel": 7
   },
   "snapshots": {
-    "dayCount": 18,
+    "dayCount": 19,
     "daysCollected": [
       "2026-10-18",
       "2026-11-19",
@@ -483,13 +474,14 @@
       "2026-12-04",
       "2026-12-05",
       "2026-12-06",
-      "2026-12-08"
+      "2026-12-08",
+      "2026-12-10"
     ],
     "models": [
       "ecmwf_ifs",
       "gfs_seamless"
     ],
-    "snapshotCount": 1079
+    "snapshotCount": 1139
   },
   "training": {
     "acceptedEventCount": 140,

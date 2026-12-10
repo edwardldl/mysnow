@@ -1,11 +1,11 @@
 {
   "direct": {
     "acceptedEventCount": 50,
-    "inputRowCount": 745,
+    "inputRowCount": 746,
     "resorts": {
       "aspen": {
         "acceptedEventCount": 50,
-        "inputRowCount": 745,
+        "inputRowCount": 746,
         "rejectedReasons": [
           "INVALID_DIRECT_PAIR",
           "INVALID_DIRECT_PAIR",
@@ -701,13 +701,14 @@
           "INVALID_DIRECT_PAIR",
           "INVALID_DIRECT_PAIR",
           "INVALID_DIRECT_PAIR",
+          "INVALID_DIRECT_PAIR",
           "INVALID_DIRECT_PAIR"
         ],
-        "rejectedRowCount": 695,
+        "rejectedRowCount": 696,
         "rejectionCounts": {
           "INSUFFICIENT_FRESH_SWE": 5,
           "INSUFFICIENT_NEW_SNOW": 11,
-          "INVALID_DIRECT_PAIR": 679
+          "INVALID_DIRECT_PAIR": 680
         }
       }
     }
@@ -720,7 +721,7 @@
   },
   "weakSnotelDiff": {
     "acceptedEventCount": 154,
-    "candidateCount": 2884,
+    "candidateCount": 2890,
     "gates": {
       "maxTavgC": 0.5,
       "maxTmaxC": 1.5,
@@ -728,13 +729,13 @@
       "minSweGainMm": 5.0,
       "precipExcessMm": 2.0
     },
-    "inputRowCount": 2891,
+    "inputRowCount": 2897,
     "qcWeight": 0.25,
-    "rejectedCandidateCount": 2730,
+    "rejectedCandidateCount": 2736,
     "rejectionCounts": {
-      "DEPTH_DECREASED_MELT_OR_SETTLEMENT": 776,
+      "DEPTH_DECREASED_MELT_OR_SETTLEMENT": 780,
       "INSUFFICIENT_DEPTH_GAIN": 56,
-      "INSUFFICIENT_SWE_GAIN": 1738,
+      "INSUFFICIENT_SWE_GAIN": 1740,
       "MISSING_MEASUREMENT": 3,
       "NON_CONSECUTIVE_DAYS": 7,
       "RAIN_PHASE_SUSPECTED_PRECIP_EXCESS": 71,

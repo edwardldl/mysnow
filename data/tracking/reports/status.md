@@ -1,30 +1,28 @@
 # MySnow SLR tracking status
 
-Generated for 2026-12-08.
+Generated for 2026-12-10.
 
 ## Coverage
 
 - Pilot resorts: 10 (30 forecast points)
 - Resorts with a SNOTEL station within 40 km: 7
 - Resorts with GHCN paired stations within 40 km: 1 (2 stations)
-- SNOTEL daily rows: 2891 across 7 stations
-- GHCN daily rows: 745 across 2 stations
+- SNOTEL daily rows: 2897 across 7 stations
+- GHCN daily rows: 746 across 2 stations
 
 ## Recent observations (last 3 days)
 
-- SNOTEL 1308:UT:SNTL: latest 2026-12-07
-- SNOTEL 1326:CO:SNTL: latest 2026-12-07
-- SNOTEL 590:MT:SNTL: latest 2026-12-07
+- SNOTEL 1308:UT:SNTL: latest 2026-12-08
+- SNOTEL 1326:CO:SNTL: latest 2026-12-08
+- SNOTEL 590:MT:SNTL: latest 2026-12-08
 - SNOTEL 689:WY:SNTL: latest 2026-12-07
-- SNOTEL 784:CA:SNTL: latest 2026-12-07
-- SNOTEL 791:WA:SNTL: latest 2026-12-07
-- SNOTEL 909:WA:SNTL: latest 2026-12-07
-- GHCN US1COEG0006: latest 2026-12-05
-- GHCN US1COGN0018: latest 2026-12-05
+- SNOTEL 784:CA:SNTL: latest 2026-12-08
+- SNOTEL 791:WA:SNTL: latest 2026-12-08
+- SNOTEL 909:WA:SNTL: latest 2026-12-08
 
 ## Forecast snapshots
 
-- Snapshots stored: 1079 over 18 day(s)
+- Snapshots stored: 1139 over 19 day(s)
 - Models: ecmwf_ifs, gfs_seamless
 
 ## Events
