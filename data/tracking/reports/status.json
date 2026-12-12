@@ -399,7 +399,7 @@
     ],
     "eventCount": 204
   },
-  "generatedForDate": "2026-12-10",
+  "generatedForDate": "2026-12-12",
   "observations": {
     "ghcnDailyRowCount": 746,
     "ghcnStationCount": 2,
@@ -407,37 +407,37 @@
       "ghcn": [],
       "snotel": [
         {
-          "latestObservationDate": "2026-12-08",
+          "latestObservationDate": "2026-12-10",
           "station": "1308:UT:SNTL"
         },
         {
-          "latestObservationDate": "2026-12-08",
+          "latestObservationDate": "2026-12-10",
           "station": "1326:CO:SNTL"
         },
         {
-          "latestObservationDate": "2026-12-08",
+          "latestObservationDate": "2026-12-10",
           "station": "590:MT:SNTL"
         },
         {
-          "latestObservationDate": "2026-12-07",
+          "latestObservationDate": "2026-12-10",
           "station": "689:WY:SNTL"
         },
         {
-          "latestObservationDate": "2026-12-08",
+          "latestObservationDate": "2026-12-10",
           "station": "784:CA:SNTL"
         },
         {
-          "latestObservationDate": "2026-12-08",
+          "latestObservationDate": "2026-12-10",
           "station": "791:WA:SNTL"
         },
         {
-          "latestObservationDate": "2026-12-08",
+          "latestObservationDate": "2026-12-10",
           "station": "909:WA:SNTL"
         }
       ],
       "windowDays": 3
     },
-    "snotelDailyRowCount": 2897,
+    "snotelDailyRowCount": 2912,
     "snotelStationCount": 7
   },
   "productionGates": {
@@ -455,7 +455,7 @@
     "resortsWithSnotel": 7
   },
   "snapshots": {
-    "dayCount": 19,
+    "dayCount": 20,
     "daysCollected": [
       "2026-10-18",
       "2026-11-19",
@@ -475,13 +475,14 @@
       "2026-12-05",
       "2026-12-06",
       "2026-12-08",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-12"
     ],
     "models": [
       "ecmwf_ifs",
       "gfs_seamless"
     ],
-    "snapshotCount": 1139
+    "snapshotCount": 1199
   },
   "training": {
     "acceptedEventCount": 140,
