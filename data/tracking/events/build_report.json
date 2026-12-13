@@ -1,11 +1,11 @@
 {
   "direct": {
     "acceptedEventCount": 50,
-    "inputRowCount": 746,
+    "inputRowCount": 752,
     "resorts": {
       "aspen": {
         "acceptedEventCount": 50,
-        "inputRowCount": 746,
+        "inputRowCount": 752,
         "rejectedReasons": [
           "INVALID_DIRECT_PAIR",
           "INVALID_DIRECT_PAIR",
@@ -334,6 +334,9 @@
           "INVALID_DIRECT_PAIR",
           "INVALID_DIRECT_PAIR",
           "INVALID_DIRECT_PAIR",
+          "INVALID_DIRECT_PAIR",
+          "INVALID_DIRECT_PAIR",
+          "INVALID_DIRECT_PAIR",
           "INSUFFICIENT_NEW_SNOW",
           "INVALID_DIRECT_PAIR",
           "INSUFFICIENT_NEW_SNOW",
@@ -702,26 +705,29 @@
           "INVALID_DIRECT_PAIR",
           "INVALID_DIRECT_PAIR",
           "INVALID_DIRECT_PAIR",
-          "INVALID_DIRECT_PAIR"
+          "INVALID_DIRECT_PAIR",
+          "INSUFFICIENT_NEW_SNOW",
+          "INVALID_DIRECT_PAIR",
+          "INSUFFICIENT_NEW_SNOW"
         ],
-        "rejectedRowCount": 696,
+        "rejectedRowCount": 702,
         "rejectionCounts": {
           "INSUFFICIENT_FRESH_SWE": 5,
-          "INSUFFICIENT_NEW_SNOW": 11,
-          "INVALID_DIRECT_PAIR": 680
+          "INSUFFICIENT_NEW_SNOW": 13,
+          "INVALID_DIRECT_PAIR": 684
         }
       }
     }
   },
-  "eventCount": 204,
+  "eventCount": 209,
   "eventsPath": "data/tracking/events/events.csv",
   "labelQualityCounts": {
     "direct": 50,
-    "weak_snotel_diff": 154
+    "weak_snotel_diff": 159
   },
   "weakSnotelDiff": {
-    "acceptedEventCount": 154,
-    "candidateCount": 2905,
+    "acceptedEventCount": 159,
+    "candidateCount": 2912,
     "gates": {
       "maxTavgC": 0.5,
       "maxTmaxC": 1.5,
@@ -729,17 +735,17 @@
       "minSweGainMm": 5.0,
       "precipExcessMm": 2.0
     },
-    "inputRowCount": 2912,
+    "inputRowCount": 2919,
     "qcWeight": 0.25,
-    "rejectedCandidateCount": 2751,
+    "rejectedCandidateCount": 2753,
     "rejectionCounts": {
       "DEPTH_DECREASED_MELT_OR_SETTLEMENT": 788,
       "INSUFFICIENT_DEPTH_GAIN": 58,
-      "INSUFFICIENT_SWE_GAIN": 1742,
+      "INSUFFICIENT_SWE_GAIN": 1743,
       "MISSING_MEASUREMENT": 3,
       "NON_CONSECUTIVE_DAYS": 7,
       "RAIN_PHASE_SUSPECTED_PRECIP_EXCESS": 72,
-      "RAIN_PHASE_SUSPECTED_TMAX": 48,
+      "RAIN_PHASE_SUSPECTED_TMAX": 49,
       "SLR_OUT_OF_RANGE": 4,
       "WARM_DAY": 29
     }
