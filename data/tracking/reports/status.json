@@ -399,17 +399,12 @@
     ],
     "eventCount": 218
   },
-  "generatedForDate": "2026-12-15",
+  "generatedForDate": "2026-12-16",
   "observations": {
     "ghcnDailyRowCount": 758,
     "ghcnStationCount": 2,
     "recentStations": {
-      "ghcn": [
-        {
-          "latestObservationDate": "2026-12-12",
-          "station": "US1COGN0018"
-        }
-      ],
+      "ghcn": [],
       "snotel": [
         {
           "latestObservationDate": "2026-12-14",
@@ -460,7 +455,7 @@
     "resortsWithSnotel": 7
   },
   "snapshots": {
-    "dayCount": 23,
+    "dayCount": 24,
     "daysCollected": [
       "2026-10-18",
       "2026-11-19",
@@ -484,13 +479,14 @@
       "2026-12-12",
       "2026-12-13",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ],
     "models": [
       "ecmwf_ifs",
       "gfs_seamless"
     ],
-    "snapshotCount": 1377
+    "snapshotCount": 1437
   },
   "training": {
     "acceptedEventCount": 140,

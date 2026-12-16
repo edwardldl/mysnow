@@ -1,6 +1,6 @@
 # MySnow SLR tracking status
 
-Generated for 2026-12-15.
+Generated for 2026-12-16.
 
 ## Coverage
 
@@ -19,11 +19,10 @@ Generated for 2026-12-15.
 - SNOTEL 784:CA:SNTL: latest 2026-12-14
 - SNOTEL 791:WA:SNTL: latest 2026-12-14
 - SNOTEL 909:WA:SNTL: latest 2026-12-14
-- GHCN US1COGN0018: latest 2026-12-12
 
 ## Forecast snapshots
 
-- Snapshots stored: 1377 over 23 day(s)
+- Snapshots stored: 1437 over 24 day(s)
 - Models: ecmwf_ifs, gfs_seamless
 
 ## Events
