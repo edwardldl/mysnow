@@ -381,23 +381,23 @@
   },
   "events": {
     "byClimateRegime": {
-      "continental_mountain": 156,
-      "pnw_maritime_mountain": 39,
+      "continental_mountain": 159,
+      "pnw_maritime_mountain": 40,
       "sierra_maritime_mountain": 23
     },
     "byLabelQuality": {
       "direct": 51,
-      "weak_snotel_diff": 167
+      "weak_snotel_diff": 171
     },
     "bySource": {
       "NOAA GHCN-Daily direct SNOW+WESF": 51,
-      "SNOTEL daily total-pack differencing (weak label; NOT a snow-board fresh-snow measurement)": 167
+      "SNOTEL daily total-pack differencing (weak label; NOT a snow-board fresh-snow measurement)": 171
     },
     "dateRange": [
       "2025-10-14",
-      "2026-12-14"
+      "2026-12-15"
     ],
-    "eventCount": 218
+    "eventCount": 222
   },
   "generatedForDate": "2026-12-16",
   "observations": {
@@ -407,37 +407,37 @@
       "ghcn": [],
       "snotel": [
         {
-          "latestObservationDate": "2026-12-14",
+          "latestObservationDate": "2026-12-15",
           "station": "1308:UT:SNTL"
         },
         {
-          "latestObservationDate": "2026-12-14",
+          "latestObservationDate": "2026-12-15",
           "station": "1326:CO:SNTL"
         },
         {
-          "latestObservationDate": "2026-12-14",
+          "latestObservationDate": "2026-12-15",
           "station": "590:MT:SNTL"
         },
         {
-          "latestObservationDate": "2026-12-14",
+          "latestObservationDate": "2026-12-15",
           "station": "689:WY:SNTL"
         },
         {
-          "latestObservationDate": "2026-12-14",
+          "latestObservationDate": "2026-12-15",
           "station": "784:CA:SNTL"
         },
         {
-          "latestObservationDate": "2026-12-14",
+          "latestObservationDate": "2026-12-15",
           "station": "791:WA:SNTL"
         },
         {
-          "latestObservationDate": "2026-12-14",
+          "latestObservationDate": "2026-12-15",
           "station": "909:WA:SNTL"
         }
       ],
       "windowDays": 3
     },
-    "snotelDailyRowCount": 2940,
+    "snotelDailyRowCount": 2947,
     "snotelStationCount": 7
   },
   "productionGates": {

@@ -7,18 +7,18 @@ Generated for 2026-12-16.
 - Pilot resorts: 10 (30 forecast points)
 - Resorts with a SNOTEL station within 40 km: 7
 - Resorts with GHCN paired stations within 40 km: 1 (2 stations)
-- SNOTEL daily rows: 2940 across 7 stations
+- SNOTEL daily rows: 2947 across 7 stations
 - GHCN daily rows: 758 across 2 stations
 
 ## Recent observations (last 3 days)
 
-- SNOTEL 1308:UT:SNTL: latest 2026-12-14
-- SNOTEL 1326:CO:SNTL: latest 2026-12-14
-- SNOTEL 590:MT:SNTL: latest 2026-12-14
-- SNOTEL 689:WY:SNTL: latest 2026-12-14
-- SNOTEL 784:CA:SNTL: latest 2026-12-14
-- SNOTEL 791:WA:SNTL: latest 2026-12-14
-- SNOTEL 909:WA:SNTL: latest 2026-12-14
+- SNOTEL 1308:UT:SNTL: latest 2026-12-15
+- SNOTEL 1326:CO:SNTL: latest 2026-12-15
+- SNOTEL 590:MT:SNTL: latest 2026-12-15
+- SNOTEL 689:WY:SNTL: latest 2026-12-15
+- SNOTEL 784:CA:SNTL: latest 2026-12-15
+- SNOTEL 791:WA:SNTL: latest 2026-12-15
+- SNOTEL 909:WA:SNTL: latest 2026-12-15
 
 ## Forecast snapshots
 
@@ -27,11 +27,11 @@ Generated for 2026-12-16.
 
 ## Events
 
-- Total events: 218 (2025-10-14 .. 2026-12-14)
+- Total events: 222 (2025-10-14 .. 2026-12-15)
 - label_quality=direct: 51
-- label_quality=weak_snotel_diff: 167
-- region continental_mountain: 156
-- region pnw_maritime_mountain: 39
+- label_quality=weak_snotel_diff: 171
+- region continental_mountain: 159
+- region pnw_maritime_mountain: 40
 - region sierra_maritime_mountain: 23
 
 ## Alignment and training
