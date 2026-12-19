@@ -382,24 +382,24 @@
   "events": {
     "byClimateRegime": {
       "continental_mountain": 159,
-      "pnw_maritime_mountain": 43,
+      "pnw_maritime_mountain": 45,
       "sierra_maritime_mountain": 23
     },
     "byLabelQuality": {
       "direct": 51,
-      "weak_snotel_diff": 174
+      "weak_snotel_diff": 176
     },
     "bySource": {
       "NOAA GHCN-Daily direct SNOW+WESF": 51,
-      "SNOTEL daily total-pack differencing (weak label; NOT a snow-board fresh-snow measurement)": 174
+      "SNOTEL daily total-pack differencing (weak label; NOT a snow-board fresh-snow measurement)": 176
     },
     "dateRange": [
       "2025-10-14",
-      "2026-12-17"
+      "2026-12-18"
     ],
-    "eventCount": 225
+    "eventCount": 227
   },
-  "generatedForDate": "2026-12-18",
+  "generatedForDate": "2026-12-19",
   "observations": {
     "ghcnDailyRowCount": 758,
     "ghcnStationCount": 2,
@@ -407,37 +407,37 @@
       "ghcn": [],
       "snotel": [
         {
-          "latestObservationDate": "2026-12-17",
+          "latestObservationDate": "2026-12-18",
           "station": "1308:UT:SNTL"
         },
         {
-          "latestObservationDate": "2026-12-17",
+          "latestObservationDate": "2026-12-18",
           "station": "1326:CO:SNTL"
         },
         {
-          "latestObservationDate": "2026-12-17",
+          "latestObservationDate": "2026-12-18",
           "station": "590:MT:SNTL"
         },
         {
-          "latestObservationDate": "2026-12-17",
+          "latestObservationDate": "2026-12-18",
           "station": "689:WY:SNTL"
         },
         {
-          "latestObservationDate": "2026-12-17",
+          "latestObservationDate": "2026-12-18",
           "station": "784:CA:SNTL"
         },
         {
-          "latestObservationDate": "2026-12-17",
+          "latestObservationDate": "2026-12-18",
           "station": "791:WA:SNTL"
         },
         {
-          "latestObservationDate": "2026-12-17",
+          "latestObservationDate": "2026-12-18",
           "station": "909:WA:SNTL"
         }
       ],
       "windowDays": 3
     },
-    "snotelDailyRowCount": 2961,
+    "snotelDailyRowCount": 2968,
     "snotelStationCount": 7
   },
   "productionGates": {
@@ -455,7 +455,7 @@
     "resortsWithSnotel": 7
   },
   "snapshots": {
-    "dayCount": 26,
+    "dayCount": 27,
     "daysCollected": [
       "2026-10-18",
       "2026-11-19",
@@ -482,13 +482,14 @@
       "2026-12-15",
       "2026-12-16",
       "2026-12-17",
-      "2026-12-18"
+      "2026-12-18",
+      "2026-12-19"
     ],
     "models": [
       "ecmwf_ifs",
       "gfs_seamless"
     ],
-    "snapshotCount": 1554
+    "snapshotCount": 1613
   },
   "training": {
     "acceptedEventCount": 140,
