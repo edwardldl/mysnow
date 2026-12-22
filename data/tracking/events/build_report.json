@@ -724,15 +724,15 @@
       }
     }
   },
-  "eventCount": 230,
+  "eventCount": 232,
   "eventsPath": "data/tracking/events/events.csv",
   "labelQualityCounts": {
     "direct": 51,
-    "weak_snotel_diff": 179
+    "weak_snotel_diff": 181
   },
   "weakSnotelDiff": {
-    "acceptedEventCount": 179,
-    "candidateCount": 2975,
+    "acceptedEventCount": 181,
+    "candidateCount": 2982,
     "gates": {
       "maxTavgC": 0.5,
       "maxTmaxC": 1.5,
@@ -740,17 +740,17 @@
       "minSweGainMm": 5.0,
       "precipExcessMm": 2.0
     },
-    "inputRowCount": 2982,
+    "inputRowCount": 2989,
     "qcWeight": 0.25,
-    "rejectedCandidateCount": 2796,
+    "rejectedCandidateCount": 2801,
     "rejectionCounts": {
       "DEPTH_DECREASED_MELT_OR_SETTLEMENT": 813,
-      "INSUFFICIENT_DEPTH_GAIN": 61,
-      "INSUFFICIENT_SWE_GAIN": 1754,
+      "INSUFFICIENT_DEPTH_GAIN": 62,
+      "INSUFFICIENT_SWE_GAIN": 1757,
       "MISSING_MEASUREMENT": 3,
       "NON_CONSECUTIVE_DAYS": 7,
       "RAIN_PHASE_SUSPECTED_PRECIP_EXCESS": 74,
-      "RAIN_PHASE_SUSPECTED_TMAX": 50,
+      "RAIN_PHASE_SUSPECTED_TMAX": 51,
       "SLR_OUT_OF_RANGE": 5,
       "WARM_DAY": 29
     }
