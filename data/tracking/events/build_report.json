@@ -1,11 +1,11 @@
 {
   "direct": {
-    "acceptedEventCount": 51,
-    "inputRowCount": 773,
+    "acceptedEventCount": 52,
+    "inputRowCount": 783,
     "resorts": {
       "aspen": {
-        "acceptedEventCount": 51,
-        "inputRowCount": 773,
+        "acceptedEventCount": 52,
+        "inputRowCount": 783,
         "rejectedReasons": [
           "INVALID_DIRECT_PAIR",
           "INVALID_DIRECT_PAIR",
@@ -346,6 +346,13 @@
           "INVALID_DIRECT_PAIR",
           "INVALID_DIRECT_PAIR",
           "INVALID_DIRECT_PAIR",
+          "INVALID_DIRECT_PAIR",
+          "INVALID_DIRECT_PAIR",
+          "INVALID_DIRECT_PAIR",
+          "INVALID_DIRECT_PAIR",
+          "INVALID_DIRECT_PAIR",
+          "INVALID_DIRECT_PAIR",
+          "INVALID_DIRECT_PAIR",
           "INSUFFICIENT_NEW_SNOW",
           "INVALID_DIRECT_PAIR",
           "INSUFFICIENT_NEW_SNOW",
@@ -724,30 +731,32 @@
           "INSUFFICIENT_NEW_SNOW",
           "INSUFFICIENT_NEW_SNOW",
           "INSUFFICIENT_FRESH_SWE",
+          "INVALID_DIRECT_PAIR",
+          "INVALID_DIRECT_PAIR",
           "INVALID_DIRECT_PAIR",
           "INVALID_DIRECT_PAIR",
           "INVALID_DIRECT_PAIR",
           "INVALID_DIRECT_PAIR",
           "INVALID_DIRECT_PAIR"
         ],
-        "rejectedRowCount": 722,
+        "rejectedRowCount": 731,
         "rejectionCounts": {
           "INSUFFICIENT_FRESH_SWE": 6,
           "INSUFFICIENT_NEW_SNOW": 16,
-          "INVALID_DIRECT_PAIR": 700
+          "INVALID_DIRECT_PAIR": 709
         }
       }
     }
   },
-  "eventCount": 241,
+  "eventCount": 244,
   "eventsPath": "data/tracking/events/events.csv",
   "labelQualityCounts": {
-    "direct": 51,
-    "weak_snotel_diff": 190
+    "direct": 52,
+    "weak_snotel_diff": 192
   },
   "weakSnotelDiff": {
-    "acceptedEventCount": 190,
-    "candidateCount": 3017,
+    "acceptedEventCount": 192,
+    "candidateCount": 3024,
     "gates": {
       "maxTavgC": 0.5,
       "maxTmaxC": 1.5,
@@ -755,14 +764,14 @@
       "minSweGainMm": 5.0,
       "precipExcessMm": 2.0
     },
-    "inputRowCount": 3024,
+    "inputRowCount": 3031,
     "qcWeight": 0.25,
-    "rejectedCandidateCount": 2827,
+    "rejectedCandidateCount": 2832,
     "rejectionCounts": {
-      "DEPTH_DECREASED_MELT_OR_SETTLEMENT": 830,
+      "DEPTH_DECREASED_MELT_OR_SETTLEMENT": 832,
       "INSUFFICIENT_DEPTH_GAIN": 64,
-      "INSUFFICIENT_SWE_GAIN": 1761,
-      "MISSING_MEASUREMENT": 3,
+      "INSUFFICIENT_SWE_GAIN": 1763,
+      "MISSING_MEASUREMENT": 4,
       "NON_CONSECUTIVE_DAYS": 7,
       "RAIN_PHASE_SUSPECTED_PRECIP_EXCESS": 77,
       "RAIN_PHASE_SUSPECTED_TMAX": 51,
