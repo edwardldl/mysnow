@@ -756,7 +756,7 @@
   },
   "weakSnotelDiff": {
     "acceptedEventCount": 192,
-    "candidateCount": 3024,
+    "candidateCount": 3031,
     "gates": {
       "maxTavgC": 0.5,
       "maxTmaxC": 1.5,
@@ -764,14 +764,14 @@
       "minSweGainMm": 5.0,
       "precipExcessMm": 2.0
     },
-    "inputRowCount": 3031,
+    "inputRowCount": 3038,
     "qcWeight": 0.25,
-    "rejectedCandidateCount": 2832,
+    "rejectedCandidateCount": 2839,
     "rejectionCounts": {
-      "DEPTH_DECREASED_MELT_OR_SETTLEMENT": 832,
+      "DEPTH_DECREASED_MELT_OR_SETTLEMENT": 840,
       "INSUFFICIENT_DEPTH_GAIN": 64,
       "INSUFFICIENT_SWE_GAIN": 1763,
-      "MISSING_MEASUREMENT": 4,
+      "MISSING_MEASUREMENT": 3,
       "NON_CONSECUTIVE_DAYS": 7,
       "RAIN_PHASE_SUSPECTED_PRECIP_EXCESS": 77,
       "RAIN_PHASE_SUSPECTED_TMAX": 51,
