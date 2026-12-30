@@ -748,15 +748,15 @@
       }
     }
   },
-  "eventCount": 244,
+  "eventCount": 245,
   "eventsPath": "data/tracking/events/events.csv",
   "labelQualityCounts": {
     "direct": 52,
-    "weak_snotel_diff": 192
+    "weak_snotel_diff": 193
   },
   "weakSnotelDiff": {
-    "acceptedEventCount": 192,
-    "candidateCount": 3031,
+    "acceptedEventCount": 193,
+    "candidateCount": 3038,
     "gates": {
       "maxTavgC": 0.5,
       "maxTmaxC": 1.5,
@@ -764,13 +764,13 @@
       "minSweGainMm": 5.0,
       "precipExcessMm": 2.0
     },
-    "inputRowCount": 3038,
+    "inputRowCount": 3045,
     "qcWeight": 0.25,
-    "rejectedCandidateCount": 2839,
+    "rejectedCandidateCount": 2845,
     "rejectionCounts": {
-      "DEPTH_DECREASED_MELT_OR_SETTLEMENT": 840,
+      "DEPTH_DECREASED_MELT_OR_SETTLEMENT": 844,
       "INSUFFICIENT_DEPTH_GAIN": 64,
-      "INSUFFICIENT_SWE_GAIN": 1763,
+      "INSUFFICIENT_SWE_GAIN": 1765,
       "MISSING_MEASUREMENT": 3,
       "NON_CONSECUTIVE_DAYS": 7,
       "RAIN_PHASE_SUSPECTED_PRECIP_EXCESS": 77,
