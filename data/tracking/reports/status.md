@@ -1,24 +1,24 @@
 # MySnow SLR tracking status
 
-Generated for 2027-01-01.
+Generated for 2027-01-02.
 
 ## Coverage
 
 - Pilot resorts: 10 (30 forecast points)
 - Resorts with a SNOTEL station within 40 km: 7
 - Resorts with GHCN paired stations within 40 km: 1 (2 stations)
-- SNOTEL daily rows: 3059 across 7 stations
+- SNOTEL daily rows: 3066 across 7 stations
 - GHCN daily rows: 790 across 2 stations
 
 ## Recent observations (last 3 days)
 
-- SNOTEL 1308:UT:SNTL: latest 2026-12-31
-- SNOTEL 1326:CO:SNTL: latest 2026-12-31
-- SNOTEL 590:MT:SNTL: latest 2026-12-31
-- SNOTEL 689:WY:SNTL: latest 2026-12-31
-- SNOTEL 784:CA:SNTL: latest 2026-12-31
-- SNOTEL 791:WA:SNTL: latest 2026-12-31
-- SNOTEL 909:WA:SNTL: latest 2026-12-31
+- SNOTEL 1308:UT:SNTL: latest 2027-01-01
+- SNOTEL 1326:CO:SNTL: latest 2027-01-01
+- SNOTEL 590:MT:SNTL: latest 2027-01-01
+- SNOTEL 689:WY:SNTL: latest 2027-01-01
+- SNOTEL 784:CA:SNTL: latest 2027-01-01
+- SNOTEL 791:WA:SNTL: latest 2027-01-01
+- SNOTEL 909:WA:SNTL: latest 2027-01-01
 
 ## Forecast snapshots
 
@@ -27,12 +27,12 @@ Generated for 2027-01-01.
 
 ## Events
 
-- Total events: 250 (2025-10-14 .. 2026-12-31)
+- Total events: 252 (2025-10-14 .. 2027-01-01)
 - label_quality=direct: 52
-- label_quality=weak_snotel_diff: 198
-- region continental_mountain: 172
+- label_quality=weak_snotel_diff: 200
+- region continental_mountain: 173
 - region pnw_maritime_mountain: 51
-- region sierra_maritime_mountain: 27
+- region sierra_maritime_mountain: 28
 
 ## Alignment and training
 

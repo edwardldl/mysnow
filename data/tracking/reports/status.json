@@ -381,25 +381,25 @@
   },
   "events": {
     "byClimateRegime": {
-      "continental_mountain": 172,
+      "continental_mountain": 173,
       "pnw_maritime_mountain": 51,
-      "sierra_maritime_mountain": 27
+      "sierra_maritime_mountain": 28
     },
     "byLabelQuality": {
       "direct": 52,
-      "weak_snotel_diff": 198
+      "weak_snotel_diff": 200
     },
     "bySource": {
       "NOAA GHCN-Daily direct SNOW+WESF": 52,
-      "SNOTEL daily total-pack differencing (weak label; NOT a snow-board fresh-snow measurement)": 198
+      "SNOTEL daily total-pack differencing (weak label; NOT a snow-board fresh-snow measurement)": 200
     },
     "dateRange": [
       "2025-10-14",
-      "2026-12-31"
+      "2027-01-01"
     ],
-    "eventCount": 250
+    "eventCount": 252
   },
-  "generatedForDate": "2027-01-01",
+  "generatedForDate": "2027-01-02",
   "observations": {
     "ghcnDailyRowCount": 790,
     "ghcnStationCount": 2,
@@ -407,37 +407,37 @@
       "ghcn": [],
       "snotel": [
         {
-          "latestObservationDate": "2026-12-31",
+          "latestObservationDate": "2027-01-01",
           "station": "1308:UT:SNTL"
         },
         {
-          "latestObservationDate": "2026-12-31",
+          "latestObservationDate": "2027-01-01",
           "station": "1326:CO:SNTL"
         },
         {
-          "latestObservationDate": "2026-12-31",
+          "latestObservationDate": "2027-01-01",
           "station": "590:MT:SNTL"
         },
         {
-          "latestObservationDate": "2026-12-31",
+          "latestObservationDate": "2027-01-01",
           "station": "689:WY:SNTL"
         },
         {
-          "latestObservationDate": "2026-12-31",
+          "latestObservationDate": "2027-01-01",
           "station": "784:CA:SNTL"
         },
         {
-          "latestObservationDate": "2026-12-31",
+          "latestObservationDate": "2027-01-01",
           "station": "791:WA:SNTL"
         },
         {
-          "latestObservationDate": "2026-12-31",
+          "latestObservationDate": "2027-01-01",
           "station": "909:WA:SNTL"
         }
       ],
       "windowDays": 3
     },
-    "snotelDailyRowCount": 3059,
+    "snotelDailyRowCount": 3066,
     "snotelStationCount": 7
   },
   "productionGates": {
